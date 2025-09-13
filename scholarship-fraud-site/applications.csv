@@ -1,0 +1,9 @@
+application_id,name,aadhaar,phone,bank_account,income_submitted,fraud_flag,fraud_issues,documents_text
+1,Shrihita,123412341234.0,7269473821.0,SBI5673,1234567,0,,
+2,Shrihita,123412341234.0,7269473821.0,SBI5673,123456787,0,,
+3,Aditya Pal,353097048036.0,7304036260.0,SBI14356,55000,0,,
+4,,,,,0,0,,
+5,,,,,0,0,,
+6,,,,,0,0,,
+7,Shrihita,123456868468.0,7710954572.0,SBI1234,12567890,0,,
+8,Shrihita,,,,123456,0,,

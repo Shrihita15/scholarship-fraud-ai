@@ -1,0 +1,8 @@
+streamlit
+pandas
+numpy
+pillow
+opencv-python
+pytesseract
+scikit-learn
+bcrypt
